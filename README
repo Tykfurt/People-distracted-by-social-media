@@ -1,0 +1,53 @@
+People Distracted by Social Media
+Description
+
+This project analyzes how social media usage relates to user distraction levels. Using a dataset of behavioral patterns, the script explores relationships between time spent on social media and self-reported attention.
+
+Files in This Repository
+People-distracted-by-social-media/
+│
+├── smmh.csv                          # Dataset
+├── social_media_consumption.py       # Analysis script
+└── README.md
+Dataset
+
+The dataset (smmh.csv) includes variables such as:
+
+Time spent on social media
+Frequency of use
+Distraction levels
+Behavioral patterns
+Methodology
+
+The analysis script performs:
+
+Data loading and cleaning
+Basic exploration of variables
+Identification of patterns in social media usage
+(Optional: add exactly what your script does—plots, correlations, etc.)
+Technologies Used
+Python
+Pandas
+(Add others if used: matplotlib, seaborn, etc.)
+How to Run
+Clone the repository:
+git clone https://github.com/Tykfurt/People-distracted-by-social-media.git
+cd People-distracted-by-social-media
+Install dependencies:
+pip install pandas matplotlib seaborn
+Run the script:
+python social_media_consumption.py
+Key Insights
+
+(Add real results from your analysis here. For example:)
+
+Increased time on social media is associated with higher distraction levels
+Frequent checking behavior may reduce sustained attention
+Future Improvements
+Add data visualizations (graphs)
+Convert analysis into a Jupyter Notebook
+Apply statistical tests or machine learning models
+Improve code modularity
+License
+
+MIT License
